@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+
+# Large dataset files (we will download these ourselves)
+data/
+
+# Output files created while testing
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
